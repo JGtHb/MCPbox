@@ -19,7 +19,7 @@ argon2-cffi==25.1.0
 prometheus-fastapi-instrumentator==7.1.0
 
 # HTTP client for API calls
-httpx==0.28.1
+httpx==0.29.0
 
 # Templating for code generation
 jinja2==3.1.6
