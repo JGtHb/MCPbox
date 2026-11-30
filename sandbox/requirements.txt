@@ -1,7 +1,7 @@
 # Shared Sandbox Service
 # Dynamically loads and executes MCP tools
 
-httpx==0.28.1
+httpx==0.29.0
 socksio==1.0.0  # SOCKS5 proxy support for httpx (all traffic routes through socks-proxy)
 PySocks==1.7.1  # SOCKS5 proxy support for pip (pip uses urllib3, not httpx)
 fastapi==0.162.5
