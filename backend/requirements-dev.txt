@@ -2,7 +2,7 @@
 pytest==9.2.0
 pytest-asyncio==1.5.0
 pytest-cov==7.0.0
-httpx==0.28.1  # For TestClient
+httpx==0.29.0  # For TestClient
 aiosqlite==0.22.1  # For in-memory test database
 
 # Testcontainers for automatic PostgreSQL provisioning (optional but recommended)
